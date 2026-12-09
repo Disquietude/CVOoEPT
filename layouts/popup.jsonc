@@ -1,25 +1,39 @@
 {
-    "settings_popup": {
-        // "type": "tabbed",
-        // "tabs": [
-        //     {
-        //         "title": "H",
-        //         "content": {
-        "type": "array",
-        "orientation": "horizontal",
-        "dock": "left",
-        "content": [
-            {
-                "type": "itemgrid",
-                "item_size": 96,
-                "rows":[
-                    ["brownchests", "medalchests", "nolarge", "notraining", "stolenglyphs", "droppedglyphs"],
-                    ["shuffledominus", "reqbarlowe", "opencastle", "reqvillagers", "villagers"]
-                ]
-            }
+  "settings_popup": {
+    // "type": "tabbed",
+    // "tabs": [
+    //     {
+    //         "title": "H",
+    //         "content": {
+    "type": "array",
+    "orientation": "horizontal",
+    "dock": "left",
+    "content": [
+      {
+        "type": "itemgrid",
+        "item_size": 96,
+        "rows": [
+          [
+            "brownchests",
+            "medalchests",
+            "nolarge",
+            "notraining",
+            "stolenglyphs",
+            "droppedglyphs"
+          ],
+          [
+            "familyquestswithouteveryone",
+            "barlowevillagers",
+            "reqbarlowe",
+            "dominuslessbarlowe",
+            "opencastle",
+            "draculavillagers"
+          ]
         ]
-                // }
-            // }
-        // ]
-    }
+      }
+    ]
+    // }
+    // }
+    // ]
+  }
 }

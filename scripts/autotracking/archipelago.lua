@@ -129,18 +129,20 @@ end
 -- apply everything needed from slot_data, called from onClear
 function apply_slot_data(slot_data)
 	-- Give Starting Items
-	-- Tracker:FindObjectForCode(slot_data["starting_glyph"]).Active = true
-	local lizard_tail = slot_data["start_with_lizard_tail"]
+	local lizard_tail = slot_data["start_with_lizard_tail"] > 0
 	if lizard_tail then
 		Tracker:FindObjectForCode("slide").Active = true
 	end
-	local glyph_union = slot_data["start_with_glyph_union"]
+
+	local glyph_union = slot_data["start_with_glyph_union"] > 0
 	if glyph_union then
 		Tracker:FindObjectForCode("special").Active = true
 	end
+
 	for _, v in ipairs(slot_data["starting_villagers"]) do
 		Tracker:FindObjectForCode(v).Active = true
 	end
+
 	local starting_area = slot_data["starting_area"]
 	if starting_area > 0 then
 		local start_location_code = POSSIBLE_STARTING_MAPS[starting_area]
@@ -151,44 +153,62 @@ function apply_slot_data(slot_data)
 		end
 	end
 
-	-- Location Pool
-	local shuffle_dominus = slot_data["shuffle_dominus"]
-	if shuffle_dominus then
-		Tracker:FindObjectForCode("shuffledominus").Active = true
-	end
-	local brown_chests = slot_data["add_brown_chests"]
+	-- Read Settings from slot data
+	local brown_chests = slot_data["add_brown_chests"] == 2
 	if brown_chests then
 		Tracker:FindObjectForCode("brownchests").Active = true
 	end
-	local no_hit = slot_data["add_medal_chests"]
+
+	local no_hit = slot_data["add_medal_chests"] > 0
 	if no_hit then
 		Tracker:FindObjectForCode("medalchests").Active = true
 	end
-	-- These should be named better
-	local no_parkour = slot_data["remove_training_hall"]
-	if no_parkour then
-		Tracker:FindObjectForCode("notraining").Active = false
-	end
-	local no_enemy_rush = slot_data["remove_large_cavern"]
-	if no_enemy_rush then
+	
+	local remove_large_cavern = slot_data["remove_large_cavern"] > 0
+	if remove_large_cavern then
 		Tracker:FindObjectForCode("nolarge").Active = false
 	end
 
-	Tracker:FindObjectForCode("villagers").Active = slot_data["randomize_villagers"] == 2
-	Tracker:FindObjectForCode("stolenglyphs").Active = slot_data["stolen_glyphs"] == 2
-	Tracker:FindObjectForCode("droppedglyphs").Active = slot_data["dropped_glyphs"] == 2
+	local remove_training_hall = slot_data["remove_training_hall"] > 0
+	if remove_training_hall then
+		Tracker:FindObjectForCode("notraining").Active = false
+	end
 
-	-- Logic
-	local open_castle = slot_data["open_castle"]
+	local randomize_stolen_glyphs = slot_data["stolen_glyphs"] == 2
+	if randomize_stolen_glyphs then
+		Tracker:FindObjectForCode("stolenglyphs").Active = true
+	end
+
+	local randomize_dropped_glyphs = slot_data["dropped_glyphs"] == 2
+	if randomize_dropped_glyphs then
+		Tracker:FindObjectForCode("droppedglyphs").Active = true
+	end
+
+	local family_quests_without_everyone = slot_data["family_quests"] > 0
+	if family_quests_without_everyone then
+		Tracker:FindObjectForCode("familyquestswithouteveryone").Active = true
+	end
+
+	local barlowe_villagers = slot_data["villagers_required"]
+	Tracker:FindObjectForCode("barlowevillagers").AcquiredCount = barlowe_villagers
+
+	local barlowe_required = slot_data["barlowe_required"] > 0
+	if barlowe_required then
+		Tracker:FindObjectForCode("reqbarlowe").Active = true
+	end
+
+	local dominusless_barlowe = slot_data["dominusless_barlowe"] > 0
+	if dominusless_barlowe then
+		Tracker:FindObjectForCode("dominuslessbarlowe").Active = true
+	end
+
+	local open_castle = slot_data["open_castle"] > 0
 	if open_castle then
 		Tracker:FindObjectForCode("opencastle").Active = true
 	end
-	local villager_amount = slot_data["villagers_required"]
-	Tracker:FindObjectForCode("reqvillagers").AcquiredCount = villager_amount
-	local barlowe = slot_data["barlowe_required"]
-	if barlowe then
-		Tracker:FindObjectForCode("reqbarlowe").Active = true
-	end
+
+	local dracula_villagers = slot_data["dracula_villagers"]
+	Tracker:FindObjectForCode("draculavillagers").AcquiredCount = dracula_villagers
 
 	-- We don't need these since PT can check for things not in the pool
 	-- -- generator puzzle

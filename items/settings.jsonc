@@ -1,127 +1,120 @@
 [
-    {
-        "name": "Shuffle Dominus",
-        "type": "toggle",
-        "img": "images/items/glyphs/dominus1.png",
-        "codes": "shuffledominus"
-    },
-    {
-        "name": "Add Brown Chests",
-        "type": "toggle",
-        "img": "images/settings/addbrownchests.png",
-        "codes": "brownchests"
-    },
-    {
-        "name": "Add Medal Chests",
-        "type": "toggle",
-        "img": "images/settings/addbluechests.png",
-        "codes": "medalchests"
-    },
-    {
-        "name": "Randomize Stolen Glyphs",
-        "type": "toggle",
-        "img": "images/settings/stolenglyphs.png",
-        "codes": "stolenglyphs, stolensanity"
-    },
-    // {
-    //     "name": "Randomize Stolen Glyphs",
-    //     "type": "progressive",
-    //     "allow_disabled": true,
-    //     "stages": [
-    //         {
-    //             "img": "images/chests/ap.png",
-    //             "codes": "stolenglyphs, stolenshuffled",
-    //             "inherit_codes": false
-    //         },
-    //         {
-    //             "img": "images/settings/stolenglyphs.png",
-    //             "codes": "stolenglyphs, stolensanity",
-    //             "inherit_codes": false
-    //         }
-    //     ]
-    // },
-    {
-        "name": "Randomize Dropped Glyphs",
-        "type": "toggle",
-        "img": "images/settings/droppedglyphs.png",
-        "codes": "droppedglyphs, droppedsanity"
-    },
-    // {
-    //     "name": "Randomize Dropped Glyphs",
-    //     "type": "progressive",
-    //     "allow_disabled": true,
-    //     "stages": [
-    //         {
-    //             "img": "images/chests/ap.png",
-    //             "codes": "droppedglyphs, droppedshuffled",
-    //             "inherit_codes": false
-    //         },
-    //         {
-    //             "img": "images/settings/droppedglyphs.png",
-    //             "codes": "droppedglyphs, droppedsanity",
-    //             "inherit_codes": false
-    //         }
-    //     ]
-    // },
-    {
-        "name": "Randomize Villagers",
-        "type": "toggle",
-        "img": "images/settings/villagersanity.png",
-        "codes": "villagers, villagersanity"
-    },
-    // {
-    //     "name": "Randomize Villagers",
-    //     "type": "progressive",
-    //     "allow_disabled": true,
-    //     "stages": [
-    //         {
-    //             "img": "images/chests/ap.png",
-    //             "codes": "villagers, villagershuffled",
-    //             "inherit_codes": false
-    //         },
-    //         {
-    //             "img": "images/chests/ap.png",
-    //             "codes": "villagers, villagersanity",
-    //             "inherit_codes": false
-    //         }
-    //     ]
-    // },
-    {
-        "name": "Training Hall Enabled",
-        "type": "toggle",
-        "initial_active_state": true,
-        "img": "images/items/map_icons/hall.png",
-        "codes": "notraining"
-    },
-    {
-        "name": "Large Cavern Enabled",
-        "type": "toggle",
-        "initial_active_state": true,
-        "img": "images/items/map_icons/cavern.png",
-        "codes": "nolarge"
-    },
-    {
-        "name": "Open Castle",
-        "type": "toggle",
-        "img": "images/items/map_icons/castle.png",
-        "codes": "opencastle"
-    },
-    {
-        "name": "Barlowe Required",
-        "type": "toggle",
-        "img": "images/settings/barlowe.png",
-        "disabled_img": "images/settings/barhighe.png",
-        "disabled_img_mods": "grey",
-        "codes": "reqbarlowe"
-    },
-    {
-        "name": "Villagers Required",
-        "type": "consumable",
-        "min_quantity": 0,
-        "max_quantity": 13,
-        "increment": 1,
-        "decrement": 1,
-        "img": "images/settings/villageramount.png",
-        "codes": "reqvillagers"
-    }
+  {
+    "name": "Add Brown Chests",
+    "type": "toggle",
+    "img": "images/settings/addbrownchests.png",
+    "codes": "brownchests"
+  },
+  {
+    "name": "Add Medal Chests",
+    "type": "toggle",
+    "img": "images/settings/addbluechests.png",
+    "codes": "medalchests"
+  },
+  {
+    "name": "Large Cavern Enabled",
+    "type": "toggle",
+    "initial_active_state": true,
+    "img": "images/items/map_icons/cavern.png",
+    "codes": "nolarge"
+  },
+  {
+    "name": "Training Hall Enabled",
+    "type": "toggle",
+    "initial_active_state": true,
+    "img": "images/items/map_icons/hall.png",
+    "codes": "notraining"
+  },
+  {
+    "name": "Randomize Stolen Glyphs",
+    "type": "toggle",
+    "img": "images/settings/stolenglyphs.png",
+    "codes": "stolenglyphs, stolensanity"
+  },
+  // {
+  //     "name": "Randomize Stolen Glyphs",
+  //     "type": "progressive",
+  //     "allow_disabled": true,
+  //     "stages": [
+  //         {
+  //             "img": "images/chests/ap.png",
+  //             "codes": "stolenglyphs, stolenshuffled",
+  //             "inherit_codes": false
+  //         },
+  //         {
+  //             "img": "images/settings/stolenglyphs.png",
+  //             "codes": "stolenglyphs, stolensanity",
+  //             "inherit_codes": false
+  //         }
+  //     ]
+  // },
+  {
+    "name": "Randomize Dropped Glyphs",
+    "type": "toggle",
+    "img": "images/settings/droppedglyphs.png",
+    "codes": "droppedglyphs, droppedsanity"
+  },
+  // {
+  //     "name": "Randomize Dropped Glyphs",
+  //     "type": "progressive",
+  //     "allow_disabled": true,
+  //     "stages": [
+  //         {
+  //             "img": "images/chests/ap.png",
+  //             "codes": "droppedglyphs, droppedshuffled",
+  //             "inherit_codes": false
+  //         },
+  //         {
+  //             "img": "images/settings/droppedglyphs.png",
+  //             "codes": "droppedglyphs, droppedsanity",
+  //             "inherit_codes": false
+  //         }
+  //     ]
+  // },
+  {
+    "name": "Family Quests without Everyone",
+    "type": "toggle",
+    "img": "images/items/villagers/anna.png",
+    "codes": "familyquestswithouteveryone"
+  },
+  {
+    "name": "Dominusless Barlowe",
+    "type": "toggle",
+    "img": "images/settings/dominusless.png",
+    "codes": "dominuslessbarlowe"
+  },
+  {
+    "name": "Barlowe Required",
+    "type": "toggle",
+    "img": "images/settings/barlowe.png",
+    "disabled_img": "images/settings/barhighe.png",
+    "disabled_img_mods": "grey",
+    "codes": "reqbarlowe"
+  },
+  {
+    "name": "Barlowe Villagers Required",
+    "type": "consumable",
+    "min_quantity": 0,
+    "max_quantity": 13,
+    "increment": 1,
+    "decrement": 1,
+    "img": "images/settings/barlowe_villagers.png",
+    "codes": "barlowevillagers"
+  },
+  {
+    "name": "Open Castle",
+    "type": "toggle",
+    "img": "images/items/map_icons/castle.png",
+    "codes": "opencastle"
+  },
+  {
+    "name": "Dracula Villagers Required",
+    "type": "consumable",
+    "min_quantity": 0,
+    "max_quantity": 13,
+    "increment": 1,
+    "decrement": 1,
+    "img": "images/settings/dracula_villagers.png",
+    "codes": "draculavillagers"
+  }
 ]

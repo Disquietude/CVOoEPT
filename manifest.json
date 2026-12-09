@@ -1,10 +1,10 @@
 {
-  "name": "Castlevania: Order of Ecclesia Pack for PopTracker",
+  "name": "Castlevania: Order of Ecclesia PopTracker Pack",
   "game_name": "Castlevania: Order of Ecclesia",
   "package_version": "1.1",
   "package_uid": "cvooe_pack",
   "platform": "nds",
-  "author": "Disquietude",
+  "author": "Schwartz Gandhi, maintained by Disquietude",
   "min_poptracker_version": "0.25.9",
   "target_poptracker_version": "0.35.4",
   "variants": {
@@ -16,5 +16,6 @@
       "display_name": "Items Only",
       "flags": ["ap"]
     }
-  }
+  },
+  "versions_url": "https://raw.githubusercontent.com/Disquietude/CVOoEPT/refs/heads/main/versions.json"
 }

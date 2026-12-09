@@ -1,92 +1,85 @@
 [
-	{
-		"name": "Ecclesia Locations",
-		"chest_unopened_img": "images/chests/brown.png",
-		"chest_opened_img": "images/chests/brown_o.png",
-		"children": [
-			{
-				"name": "Center Chest",
-				"access_rules": [
-					"@Ecclesia"
-				],
-				"sections": [
-					{
-						"name": ""
-					}
-				],
-				"map_locations": [
-					{
-						"map": "Ecclesia",
-						"x": 632,
-						"y": 452
-					}
-				]
-			},
-			{
-				"name": "Hidden Chest",
-				"access_rules": [
-					"@Ecclesia"
-				],
-				"sections": [
-					{
-						"name": ""
-					}
-				],
-				"map_locations": [
-					{
-						"map": "Ecclesia",
-						"x": 632,
-						"y": 432
-					}
-				]
-			},
-			{
-				"name": "Training Hall Chest",
-				"chest_unopened_img": "images/chests/red.png",
-				"chest_opened_img": "images/chests/red_o.png",
-				"access_rules": [
-					"@Ecclesia"
-				],
-				"sections": [
-					{
-						"name": ""
-					}
-				],
-				"map_locations": [
-					{
-						"map": "Ecclesia",
-						"x": 522,
-						"y": 452
-					}
-				]
-			},
-			{
-				"name": "Barlowe",
-				"access_rules": [
-					"@Ecclesia, dominus1, dominus2, dominus3, $RequiredVillagers"
-				],
-				"sections": [
-					{
-						"name": "No-Hit Chest",
-						"chest_unopened_img": "images/chests/blue.png",
-						"chest_opened_img": "images/chests/blue_o.png",
-						"visibility_rules": [
-							"medalchests"
-						]
-					},
-					{
-						"name": "Glyph",
-						"ref": "Glyphsanity/Stolen Glyphs/Barlowe Glyph"
-					}
-				],
-				"map_locations": [
-					{
-						"map": "Ecclesia",
-						"x": 662,
-						"y": 432
-					}
-				]
-			}
-		]
-	}
+  {
+    "name": "Ecclesia Locations",
+    "chest_unopened_img": "images/chests/brown.png",
+    "chest_opened_img": "images/chests/brown_o.png",
+    "children": [
+      {
+        "name": "Center Chest",
+        "access_rules": ["@Ecclesia"],
+        "sections": [
+          {
+            "name": ""
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Ecclesia",
+            "x": 632,
+            "y": 452
+          }
+        ]
+      },
+      {
+        "name": "Hidden Chest",
+        "access_rules": ["@Ecclesia"],
+        "sections": [
+          {
+            "name": ""
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Ecclesia",
+            "x": 632,
+            "y": 432
+          }
+        ]
+      },
+      {
+        "name": "Training Hall Chest",
+        "chest_unopened_img": "images/chests/red.png",
+        "chest_opened_img": "images/chests/red_o.png",
+        "access_rules": ["@Ecclesia"],
+        "sections": [
+          {
+            "name": ""
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Ecclesia",
+            "x": 522,
+            "y": 452
+          }
+        ]
+      },
+      {
+        "name": "Barlowe",
+        "access_rules": [
+          "@Ecclesia, dominus1, dominus2, dominus3, $RequiredVillagers|barlowe",
+          "@Ecclesia, dominuslessbarlowe, $RequiredVillagers|barlowe"
+        ],
+        "sections": [
+          {
+            "name": "No-Hit Chest",
+            "chest_unopened_img": "images/chests/blue.png",
+            "chest_opened_img": "images/chests/blue_o.png",
+            "visibility_rules": ["medalchests"]
+          },
+          {
+            "name": "Glyph",
+            "ref": "Glyphsanity/Stolen Glyphs/Barlowe Glyph"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Ecclesia",
+            "x": 662,
+            "y": 432
+          }
+        ]
+      }
+    ]
+  }
 ]

@@ -83,15 +83,20 @@ function generator()
     end
 end
 
+function BarloweNotRequired()
+    return Tracker:ProviderCountForCode("reqbarlowe") == 0
+end
+
 function SimpleOOL(code)
     local trick_dict = {
         ["skeleblue"] = "Giant Skeleton No-Hit Without Movement",
         ["gearjump"] = "Mechanical Tower Lowest Gear Room with Double Jump",
-        ["catspike"] = "Tymeo Mountains Spike Room With Arma Felix",
+        ["catspike"] = "Cross Spikes with Arma Felix",
         ["noslidefish"] = "Gravedorcus Without Slide",
         ["skeledude"] = "Giant Skeleton Without Movement",
         ["jailjump"] = "Minera Prison Island Final Area With Double Jump",
         ["parkour"] = "Training Hall Without Rapidus",
+        ["mistykicks"] = "Misty Forest Ledges with Kicks"
     }
     return checktrick(trick_dict[code])
 end
@@ -104,19 +109,25 @@ function GetDoorConnection(door_in_question)
     end
 end
 
-function RequiredVillagers()
+function RequiredVillagers(bossName)
+    --count villagers in possession
+    local h = 0
     local villagers = {
         "priest", "merchant", "healer", "jewelist", 
         "boy", "girl", "mom", "grandma", "musician", 
         "clothier", "blacksmith", "chef", "reporter"
     }
-    local h = 0
     for _, v in ipairs(villagers) do
         if has(v) then
             h = h + 1
         end
     end
-    if h >= Tracker:FindObjectForCode("reqvillagers").AcquiredCount then
-        return true
+
+    local bossCode = "barlowevillagers"
+
+    if bossName == "dracula" then
+        bossCode = "draculavillagers"
     end
+
+    return h >= Tracker:FindObjectForCode(bossCode).AcquiredCount
 end

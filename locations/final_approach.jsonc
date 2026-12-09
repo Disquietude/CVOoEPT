@@ -1,190 +1,171 @@
 [
-	{
-		"name": "Final Approach Locations",
-		"chest_unopened_img": "images/chests/brown.png",
-		"chest_opened_img": "images/chests/brown_o.png",
-		"children": [
-			{
-				"name": "Lower Big Room Chest",
-				"visibility_rules": [
-					"brownchests"
-				],
-				"access_rules": [
-					"@Dracula's Castle Regions/Final Approach/Entrance"
-				],
-				"sections": [
-					{
-						"name": ""
-					}
-				]
-			},
-			{
-				"name": "Central Room Left Chest",
-				"visibility_rules": [
-					"brownchests"
-				],
-				"access_rules": [
-					"@Dracula's Castle Regions/Final Approach/Entrance"
-				],
-				"sections": [
-					{
-						"name": ""
-					}
-				]
-			},
-			{
-				"name": "Central Room Pickup",
-				"chest_unopened_img": "images/chests/statue.png",
-				"chest_opened_img": "images/chests/statue_bw.png",
-				"access_rules": [
-					"@Dracula's Castle Regions/Final Approach/Entrance"
-				],
-				"sections": [
-					{
-						"name": ""
-					}
-				]
-			},
-			{
-				"name": "Central Room Right Chest",
-				"chest_unopened_img": "images/chests/red.png",
-				"chest_opened_img": "images/chests/red_o.png",
-				"access_rules": [
-					"@Dracula's Castle Regions/Final Approach/Entrance"
-				],
-				"sections": [
-					{
-						"name": ""
-					}
-				]
-			},
-			{
-				"name": "Treasure Room Left",
-				"chest_unopened_img": "images/chests/red.png",
-				"chest_opened_img": "images/chests/red_o.png",
-				"access_rules": [
-					"@Dracula's Castle Regions/Final Approach/Entrance, ^$biguppies"
-				],
-				"sections": [
-					{
-						"name": "Far Left"
-					},
-					{
-						"name": "Second From Left"
-					}
-				]
-			},
-			{
-				"name": "Treasure Room Right",
-				"chest_unopened_img": "images/chests/red.png",
-				"chest_opened_img": "images/chests/red_o.png",
-				"access_rules": [
-					"@Dracula's Castle Regions/Final Approach/Entrance, ^$biguppies"
-				],
-				"sections": [
-					{
-						"name": "Far Right"
-					},
-					{
-						"name": "Second From Right"
-					}
-				]
-			},
-			{
-				"name": "Final Room Hidden Item",
-				"chest_unopened_img": "images/chests/ap.png",
-				"chest_opened_img": "images/chests/ap_bw.png",
-				"access_rules": [
-					"@Dracula's Castle Regions/Final Approach/Entrance"
-				],
-				"sections": [
-					{
-						"name": ""
-					}
-				]
-			},
-			{
-				"name": "Upper Isolated Chest",
-				"chest_unopened_img": "images/chests/red.png",
-				"chest_opened_img": "images/chests/red_o.png",
-				"access_rules": [
-					"@Dracula's Castle Regions/Final Approach/Entrance"
-				],
-				"sections": [
-					{
-						"name": ""
-					}
-				]
-			},
-			{
-				"name": "Final Stash Left",
-				"chest_unopened_img": "images/chests/red.png",
-				"chest_opened_img": "images/chests/red_o.png",
-				"access_rules": [
-					"@Dracula's Castle Regions/Final Approach/Entrance, ^$biguppies"
-				],
-				"sections": [
-					{
-						"name": "Far Left"
-					},
-					{
-						"name": "Second From Left"
-					}
-				]
-			},
-			{
-				"name": "Final Stash Right",
-				"chest_unopened_img": "images/chests/red.png",
-				"chest_opened_img": "images/chests/red_o.png",
-				"access_rules": [
-					"@Dracula's Castle Regions/Final Approach/Entrance, ^$biguppies"
-				],
-				"sections": [
-					{
-						"name": "Far Right"
-					},
-					{
-						"name": "Second From Right"
-					}
-				]
-			},
-			{
-				"name": "Throne Right Chest",
-				"chest_unopened_img": "images/chests/red.png",
-				"chest_opened_img": "images/chests/red_o.png",
-				"access_rules": [
-					"@Dracula's Castle Regions/Final Approach/Entrance, wall"
-				],
-				"sections": [
-					{
-						"name": ""
-					}
-				]
-			},
-			{
-				"name": "Throne Left Chest",
-				"chest_unopened_img": "images/chests/red.png",
-				"chest_opened_img": "images/chests/red_o.png",
-				"access_rules": [
-					"@Dracula's Castle Regions/Final Approach/Entrance, wall"
-				],
-				"sections": [
-					{
-						"name": ""
-					}
-				]
-			},
-			{
-				"name": "Defeat Dracula",
-				"access_rules": [
-					"@Dracula's Castle Regions/Final Approach/Throne, dominus1, dominus2, dominus3, special" // barlowe
-				],
-				"sections": [
-					{
-						"name": ""
-					}
-				]
-			}
-		]
-	}
+  {
+    "name": "Final Approach Locations",
+    "chest_unopened_img": "images/chests/brown.png",
+    "chest_opened_img": "images/chests/brown_o.png",
+    "children": [
+      {
+        "name": "Lower Big Room Chest",
+        "visibility_rules": ["brownchests"],
+        "access_rules": ["@Dracula's Castle Regions/Final Approach/Entrance"],
+        "sections": [
+          {
+            "name": ""
+          }
+        ]
+      },
+      {
+        "name": "Central Room Left Chest",
+        "visibility_rules": ["brownchests"],
+        "access_rules": ["@Dracula's Castle Regions/Final Approach/Entrance"],
+        "sections": [
+          {
+            "name": ""
+          }
+        ]
+      },
+      {
+        "name": "Central Room Pickup",
+        "chest_unopened_img": "images/chests/statue.png",
+        "chest_opened_img": "images/chests/statue_bw.png",
+        "access_rules": ["@Dracula's Castle Regions/Final Approach/Entrance"],
+        "sections": [
+          {
+            "name": ""
+          }
+        ]
+      },
+      {
+        "name": "Central Room Right Chest",
+        "chest_unopened_img": "images/chests/red.png",
+        "chest_opened_img": "images/chests/red_o.png",
+        "access_rules": ["@Dracula's Castle Regions/Final Approach/Entrance"],
+        "sections": [
+          {
+            "name": ""
+          }
+        ]
+      },
+      {
+        "name": "Treasure Room Left",
+        "chest_unopened_img": "images/chests/red.png",
+        "chest_opened_img": "images/chests/red_o.png",
+        "access_rules": [
+          "@Dracula's Castle Regions/Final Approach/Entrance, ^$biguppies"
+        ],
+        "sections": [
+          {
+            "name": "Far Left"
+          },
+          {
+            "name": "Second From Left"
+          }
+        ]
+      },
+      {
+        "name": "Treasure Room Right",
+        "chest_unopened_img": "images/chests/red.png",
+        "chest_opened_img": "images/chests/red_o.png",
+        "access_rules": [
+          "@Dracula's Castle Regions/Final Approach/Entrance, ^$biguppies"
+        ],
+        "sections": [
+          {
+            "name": "Far Right"
+          },
+          {
+            "name": "Second From Right"
+          }
+        ]
+      },
+      {
+        "name": "Final Room Hidden Item",
+        "chest_unopened_img": "images/chests/ap.png",
+        "chest_opened_img": "images/chests/ap_bw.png",
+        "access_rules": ["@Dracula's Castle Regions/Final Approach/Entrance"],
+        "sections": [
+          {
+            "name": ""
+          }
+        ]
+      },
+      {
+        "name": "Upper Isolated Chest",
+        "chest_unopened_img": "images/chests/red.png",
+        "chest_opened_img": "images/chests/red_o.png",
+        "access_rules": ["@Dracula's Castle Regions/Final Approach/Entrance"],
+        "sections": [
+          {
+            "name": ""
+          }
+        ]
+      },
+      {
+        "name": "Final Stash Left",
+        "chest_unopened_img": "images/chests/red.png",
+        "chest_opened_img": "images/chests/red_o.png",
+        "access_rules": [
+          "@Dracula's Castle Regions/Final Approach/Entrance, ^$biguppies"
+        ],
+        "sections": [
+          {
+            "name": "Far Left"
+          },
+          {
+            "name": "Second From Left"
+          }
+        ]
+      },
+      {
+        "name": "Final Stash Right",
+        "chest_unopened_img": "images/chests/red.png",
+        "chest_opened_img": "images/chests/red_o.png",
+        "access_rules": [
+          "@Dracula's Castle Regions/Final Approach/Entrance, ^$biguppies"
+        ],
+        "sections": [
+          {
+            "name": "Far Right"
+          },
+          {
+            "name": "Second From Right"
+          }
+        ]
+      },
+      {
+        "name": "Throne Right Chest",
+        "chest_unopened_img": "images/chests/red.png",
+        "chest_opened_img": "images/chests/red_o.png",
+        "access_rules": ["@Dracula's Castle Regions/Final Approach/Entrance, wall"],
+        "sections": [
+          {
+            "name": ""
+          }
+        ]
+      },
+      {
+        "name": "Throne Left Chest",
+        "chest_unopened_img": "images/chests/red.png",
+        "chest_opened_img": "images/chests/red_o.png",
+        "access_rules": ["@Dracula's Castle Regions/Final Approach/Entrance, wall"],
+        "sections": [
+          {
+            "name": ""
+          }
+        ]
+      },
+      {
+        "name": "Defeat Dracula",
+        "access_rules": [
+          "@Ecclesia Locations/Barlowe, @Dracula's Castle Regions/Final Approach/Throne, dominus1, dominus2, dominus3, special, $RequiredVillagers|dracula",
+          "$BarloweNotRequired, @Dracula's Castle Regions/Final Approach/Throne, dominus1, dominus2, dominus3, special, $RequiredVillagers|dracula" // if barlowe is not required
+        ],
+        "sections": [
+          {
+            "name": ""
+          }
+        ]
+      }
+    ]
+  }
 ]
