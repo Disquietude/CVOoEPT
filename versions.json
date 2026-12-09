@@ -1,14 +1,14 @@
 {
-    "versions": [
-        {
-            "package_version": "1.0",
-            "download_url": "https://github.com/SchwartzGandhi/CVOoEPT/releases/download/1.0/CVOoEPT.zip",
-            "sha256": "bbe20dc577608449dc9fd80e836f516af740c97c0a2e7538c284376d26cca5f9",
-            "changelog": [
-                "Settings now have images",
-                "Tricks specified in your yaml will now be shown as green",
-                "Locations will now be hidden in accordance to settings"
-            ]
-        }
-    ]
+  "versions": [
+    {
+      "package_version": "1.1",
+      "download_url": "https://github.com/Disquietude/CVOoEPT/releases/download/1.1/CVOoEPT.zip",
+      "sha256": "b447f60df8190c80e4626a6e7d55cd97933205d0b68f35cfb2893b96db1075d2",
+      "changelog": [
+        "Tracker now properly reads settings from slot data",
+        "Added support for new settings added in version 2.1 of the OoE apworld",
+        "Updated some of the logic for Dracula's Castle"
+      ]
+    }
+  ]
 }
