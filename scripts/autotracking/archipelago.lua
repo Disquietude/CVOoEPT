@@ -164,14 +164,14 @@ function apply_slot_data(slot_data)
 		Tracker:FindObjectForCode("medalchests").Active = true
 	end
 	
-	local remove_training_hall = slot_data["remove_training_hall"] > 0
-	if remove_training_hall then
-		Tracker:FindObjectForCode("notraining").Active = false
-	end
-
 	local remove_large_cavern = slot_data["remove_large_cavern"] > 0
 	if remove_large_cavern then
 		Tracker:FindObjectForCode("nolarge").Active = false
+	end
+
+	local remove_training_hall = slot_data["remove_training_hall"] > 0
+	if remove_training_hall then
+		Tracker:FindObjectForCode("notraining").Active = false
 	end
 
 	local randomize_stolen_glyphs = slot_data["stolen_glyphs"] == 2
@@ -182,6 +182,11 @@ function apply_slot_data(slot_data)
 	local randomize_dropped_glyphs = slot_data["dropped_glyphs"] == 2
 	if randomize_dropped_glyphs then
 		Tracker:FindObjectForCode("droppedglyphs").Active = true
+	end
+
+	local family_quests_without_everyone = slot_data["family_quests"] > 0
+	if family_quests_without_everyone then
+		Tracker:FindObjectForCode("familyquestswithouteveryone").Active = true
 	end
 
 	local barlowe_villagers = slot_data["villagers_required"]

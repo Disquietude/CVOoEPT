@@ -72,6 +72,12 @@
   //     ]
   // },
   {
+    "name": "Family Quests without Everyone",
+    "type": "toggle",
+    "img": "images/items/villagers/anna.png",
+    "codes": "familyquestswithouteveryone"
+  },
+  {
     "name": "Dominusless Barlowe",
     "type": "toggle",
     "img": "images/settings/dominusless.png",
