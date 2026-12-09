@@ -104,19 +104,25 @@ function GetDoorConnection(door_in_question)
     end
 end
 
-function RequiredVillagers()
+function RequiredVillagers(bossName)
+    --count villagers in possession
+    local h = 0
     local villagers = {
         "priest", "merchant", "healer", "jewelist", 
         "boy", "girl", "mom", "grandma", "musician", 
         "clothier", "blacksmith", "chef", "reporter"
     }
-    local h = 0
     for _, v in ipairs(villagers) do
         if has(v) then
             h = h + 1
         end
     end
-    if h >= Tracker:FindObjectForCode("reqvillagers").AcquiredCount then
-        return true
+
+    local bossCode = "barlowevillagers"
+
+    if bossName == "dracula" then
+        bossCode = "draculavillagers"
     end
+
+    return h >= Tracker:FindObjectForCode(bossCode).AcquiredCount
 end
