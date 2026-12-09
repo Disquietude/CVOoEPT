@@ -117,7 +117,8 @@
           "@Lighthouse Regions/Entrance, magnet",
           "@Lighthouse Regions/Entrance, wings",
           "@Lighthouse Regions/Entrance, fast",
-          "@Lighthouse Regions/Entrance, bot"
+          "@Lighthouse Regions/Entrance, bot",
+          "@Lighthouse Regions/Entrance, cat, ^$SimpleOOL|catspike"
         ]
       },
       {
