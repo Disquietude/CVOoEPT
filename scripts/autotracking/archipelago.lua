@@ -32,6 +32,22 @@ DOOR_MAP = {
 	["Sec03Rm0B"] = "Sec0ARm01", ["Sec0ARm01"] = "Sec03Rm0B",
 	["Sec03Rm10"] = "Sec09Rm03", ["Sec09Rm03"] = "Sec03Rm10",
 }
+POSSIBLE_STARTING_MAPS = {
+	"ruvas", 
+	"argila",
+	"kalidus",
+	"somnus",
+	"minera",
+	"lighthouse",
+	"tymeo",
+	"tristis",
+	"giants",
+	"mystery",
+	"misty",
+	"oblivion",
+	"skeleton",
+	"monastery"
+}
 
 -- gets the data storage key for hints for the current player
 -- returns nil when not connected to AP
@@ -113,7 +129,7 @@ end
 -- apply everything needed from slot_data, called from onClear
 function apply_slot_data(slot_data)
 	-- Give Starting Items
-	Tracker:FindObjectForCode(slot_data["starting_glyph"]).Active = true
+	-- Tracker:FindObjectForCode(slot_data["starting_glyph"]).Active = true
 	local lizard_tail = slot_data["start_with_lizard_tail"]
 	if lizard_tail then
 		Tracker:FindObjectForCode("slide").Active = true
@@ -126,6 +142,14 @@ function apply_slot_data(slot_data)
 		Tracker:FindObjectForCode(v).Active = true
 	end
 	local starting_area = slot_data["starting_area"]
+	if starting_area > 0 then
+		local start_location_code = POSSIBLE_STARTING_MAPS[starting_area]
+		if start_location_code == "kalidus" then
+			incrementItem(start_location_code, "consumable", 1)
+		else
+			Tracker:FindObjectForCode(start_location_code).Active = true
+		end
+	end
 
 	-- Location Pool
 	local shuffle_dominus = slot_data["shuffle_dominus"]
