@@ -1,11 +1,5 @@
 [
   {
-    "name": "Dominusless Barlowe",
-    "type": "toggle",
-    "img": "images/settings/dominusless.png",
-    "codes": "dominuslessbarlowe"
-  },
-  {
     "name": "Add Brown Chests",
     "type": "toggle",
     "img": "images/settings/addbrownchests.png",
@@ -16,6 +10,20 @@
     "type": "toggle",
     "img": "images/settings/addbluechests.png",
     "codes": "medalchests"
+  },
+  {
+    "name": "Large Cavern Enabled",
+    "type": "toggle",
+    "initial_active_state": true,
+    "img": "images/items/map_icons/cavern.png",
+    "codes": "nolarge"
+  },
+  {
+    "name": "Training Hall Enabled",
+    "type": "toggle",
+    "initial_active_state": true,
+    "img": "images/items/map_icons/hall.png",
+    "codes": "notraining"
   },
   {
     "name": "Randomize Stolen Glyphs",
@@ -64,47 +72,10 @@
   //     ]
   // },
   {
-    "name": "Randomize Villagers",
+    "name": "Dominusless Barlowe",
     "type": "toggle",
-    "img": "images/settings/villagersanity.png",
-    "codes": "villagers, villagersanity"
-  },
-  // {
-  //     "name": "Randomize Villagers",
-  //     "type": "progressive",
-  //     "allow_disabled": true,
-  //     "stages": [
-  //         {
-  //             "img": "images/chests/ap.png",
-  //             "codes": "villagers, villagershuffled",
-  //             "inherit_codes": false
-  //         },
-  //         {
-  //             "img": "images/chests/ap.png",
-  //             "codes": "villagers, villagersanity",
-  //             "inherit_codes": false
-  //         }
-  //     ]
-  // },
-  {
-    "name": "Training Hall Enabled",
-    "type": "toggle",
-    "initial_active_state": true,
-    "img": "images/items/map_icons/hall.png",
-    "codes": "notraining"
-  },
-  {
-    "name": "Large Cavern Enabled",
-    "type": "toggle",
-    "initial_active_state": true,
-    "img": "images/items/map_icons/cavern.png",
-    "codes": "nolarge"
-  },
-  {
-    "name": "Open Castle",
-    "type": "toggle",
-    "img": "images/items/map_icons/castle.png",
-    "codes": "opencastle"
+    "img": "images/settings/dominusless.png",
+    "codes": "dominuslessbarlowe"
   },
   {
     "name": "Barlowe Required",
@@ -115,16 +86,6 @@
     "codes": "reqbarlowe"
   },
   {
-    "name": "Villagers Required",
-    "type": "consumable",
-    "min_quantity": 0,
-    "max_quantity": 13,
-    "increment": 1,
-    "decrement": 1,
-    "img": "images/settings/villageramount.png",
-    "codes": "reqvillagers"
-  },
-  {
     "name": "Barlowe Villagers Required",
     "type": "consumable",
     "min_quantity": 0,
@@ -133,6 +94,12 @@
     "decrement": 1,
     "img": "images/settings/barlowe_villagers.png",
     "codes": "barlowevillagers"
+  },
+  {
+    "name": "Open Castle",
+    "type": "toggle",
+    "img": "images/items/map_icons/castle.png",
+    "codes": "opencastle"
   },
   {
     "name": "Dracula Villagers Required",

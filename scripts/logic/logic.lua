@@ -83,6 +83,10 @@ function generator()
     end
 end
 
+function BarloweNotRequired()
+    return Tracker:ProviderCountForCode("reqbarlowe") == 0
+end
+
 function SimpleOOL(code)
     local trick_dict = {
         ["skeleblue"] = "Giant Skeleton No-Hit Without Movement",

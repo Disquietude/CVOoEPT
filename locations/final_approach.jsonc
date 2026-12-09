@@ -157,8 +157,8 @@
       {
         "name": "Defeat Dracula",
         "access_rules": [
-          "@Dracula's Castle Regions/Final Approach/Throne, dominus1, dominus2, dominus3, special, $RequiredVillagers|dracula",
-          "opencastle, reqbarlowe, @Ecclesia Locations/Barlowe, @Dracula's Castle Regions/Final Approach/Throne, dominus1, dominus2, dominus3, special, $RequiredVillagers|dracula" // if barlowe is required but doesn't lock castle
+          "@Ecclesia Locations/Barlowe, @Dracula's Castle Regions/Final Approach/Throne, dominus1, dominus2, dominus3, special, $RequiredVillagers|dracula",
+          "$BarloweNotRequired, @Dracula's Castle Regions/Final Approach/Throne, dominus1, dominus2, dominus3, special, $RequiredVillagers|dracula" // if barlowe is not required
         ],
         "sections": [
           {

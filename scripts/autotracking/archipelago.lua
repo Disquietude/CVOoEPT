@@ -205,9 +205,6 @@ function apply_slot_data(slot_data)
 	local dracula_villagers = slot_data["dracula_villagers"]
 	Tracker:FindObjectForCode("draculavillagers").AcquiredCount = dracula_villagers
 
-	local villager_amount = slot_data["villagers_required"]
-	Tracker:FindObjectForCode("reqvillagers").AcquiredCount = villager_amount
-
 	-- We don't need these since PT can check for things not in the pool
 	-- -- generator puzzle
 	-- local generator_logic = slot_data["generator_logic"]
