@@ -126,7 +126,8 @@
             "access_rules": ["alexandrite"]
           },
           {
-            "name": "Item"
+            "name": "Item",
+            "access_rules": ["chrysoberyl"]
           }
         ],
         "map_locations": [
