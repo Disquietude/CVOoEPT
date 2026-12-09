@@ -21,7 +21,13 @@
             "stolenglyphs",
             "droppedglyphs"
           ],
-          ["reqbarlowe", "dominuslessbarlowe", "opencastle", "reqvillagers", "villagers"]
+          [
+            "barlowevillagers",
+            "reqbarlowe",
+            "dominuslessbarlowe",
+            "opencastle",
+            "draculavillagers"
+          ]
         ]
       }
     ]

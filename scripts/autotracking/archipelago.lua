@@ -184,6 +184,9 @@ function apply_slot_data(slot_data)
 		Tracker:FindObjectForCode("droppedglyphs").Active = true
 	end
 
+	local barlowe_villagers = slot_data["villagers_required"]
+	Tracker:FindObjectForCode("barlowevillagers").AcquiredCount = barlowe_villagers
+
 	local barlowe_required = slot_data["barlowe_required"] > 0
 	if barlowe_required then
 		Tracker:FindObjectForCode("reqbarlowe").Active = true
@@ -199,7 +202,8 @@ function apply_slot_data(slot_data)
 		Tracker:FindObjectForCode("opencastle").Active = true
 	end
 
-	Tracker:FindObjectForCode("villagers").Active = slot_data["randomize_villagers"] == 2
+	local dracula_villagers = slot_data["dracula_villagers"]
+	Tracker:FindObjectForCode("draculavillagers").AcquiredCount = dracula_villagers
 
 	local villager_amount = slot_data["villagers_required"]
 	Tracker:FindObjectForCode("reqvillagers").AcquiredCount = villager_amount

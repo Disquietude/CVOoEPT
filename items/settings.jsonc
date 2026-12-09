@@ -123,5 +123,25 @@
     "decrement": 1,
     "img": "images/settings/villageramount.png",
     "codes": "reqvillagers"
+  },
+  {
+    "name": "Barlowe Villagers Required",
+    "type": "consumable",
+    "min_quantity": 0,
+    "max_quantity": 13,
+    "increment": 1,
+    "decrement": 1,
+    "img": "images/settings/barlowe_villagers.png",
+    "codes": "barlowevillagers"
+  },
+  {
+    "name": "Dracula Villagers Required",
+    "type": "consumable",
+    "min_quantity": 0,
+    "max_quantity": 13,
+    "increment": 1,
+    "decrement": 1,
+    "img": "images/settings/dracula_villagers.png",
+    "codes": "draculavillagers"
   }
 ]
