@@ -1,582 +1,513 @@
 [
-	{
-		"name": "Kalidus Channel Locations",
-		"chest_unopened_img": "images/chests/brown.png",
-		"chest_opened_img": "images/chests/brown_o.png",
-		"children": [
-			{
-				"name": "First Room Underwater",
-				"chest_unopened_img": "images/chests/red.png",
-				"chest_opened_img": "images/chests/red_o.png",
-				"access_rules": [
-					"@Kalidus Channel Regions/Entrance, dive"
-				],
-				"sections": [
-					{
-						"name": ""
-					}
-				],
-				"map_locations": [
-					{
-						"map": "Kalidus Channel",
-						"x": 472,
-						"y": 412
-					}
-				]
-			},
-			{
-				"name": "Second Room Underwater",
-				"chest_unopened_img": "images/chests/red.png",
-				"chest_opened_img": "images/chests/red_o.png",
-				"access_rules": [
-					"@Kalidus Channel Regions/Entrance, dive"
-				],
-				"sections": [
-					{
-						"name": ""
-					}
-				],
-				"map_locations": [
-					{
-						"map": "Kalidus Channel",
-						"x": 512,
-						"y": 412
-					}
-				]
-			},
-			{
-				"name": "Third Room Underwater",
-				"visibility_rules": [
-					"brownchests"
-				],
-				"access_rules": [
-					"@Kalidus Channel Regions/Entrance, dive"
-				],
-				"sections": [
-					{
-						"name": ""
-					}
-				],
-				"map_locations": [
-					{
-						"map": "Kalidus Channel",
-						"x": 592,
-						"y": 412
-					}
-				]
-			},
-			{
-				"name": "Hallway",
-				"access_rules": [
-					"@Kalidus Channel Regions/Entrance"
-				],
-				"sections": [
-					{
-						"name": "Item 1"
-					},
-					{
-						"name": "Item 2",
-						"chest_unopened_img": "images/chests/ap.png",
-						"chest_opened_img": "images/chests/ap_bw.png"
-					}
-				],
-				"map_locations": [
-					{
-						"map": "Kalidus Channel",
-						"x": 632,
-						"y": 392
-					}
-				]
-			},
-			{
-				"name": "Right Side Hidden Item",
-				"chest_unopened_img": "images/chests/ap.png",
-				"chest_opened_img": "images/chests/ap_bw.png",
-				"access_rules": [
-					"@Kalidus Channel Regions/Entrance"
-				],
-				"sections": [
-					{
-						"name": ""
-					}
-				],
-				"map_locations": [
-					{
-						"map": "Kalidus Channel",
-						"x": 692,
-						"y": 392
-					}
-				]
-			},
-			{
-				"name": "Right Side Underwater Chest",
-				"chest_unopened_img": "images/chests/red.png",
-				"chest_opened_img": "images/chests/red_o.png",
-				"access_rules": [
-					"@Kalidus Channel Regions/Entrance, dive"
-				],
-				"sections": [
-					{
-						"name": ""
-					}
-				],
-				"map_locations": [
-					{
-						"map": "Kalidus Channel",
-						"x": 712,
-						"y": 412
-					}
-				]
-			},
-			{
-				"name": "Right Exit Underwater Chest",
-				"chest_unopened_img": "images/chests/red.png",
-				"chest_opened_img": "images/chests/red_o.png",
-				"access_rules": [
-					"@Kalidus Channel Regions/Entrance, dive"
-				],
-				"sections": [
-					{
-						"name": ""
-					}
-				],
-				"map_locations": [
-					{
-						"map": "Kalidus Channel",
-						"x": 832,
-						"y": 412
-					}
-				]
-			},
-			{
-				"name": "Upper Exit",
-				"chest_unopened_img": "images/chests/arrow_right.png",
-				"chest_opened_img": "images/chests/arrow_right_bw.png",
-				"access_rules": [
-					"@Kalidus Channel Regions/Entrance"
-				],
-				"sections": [
-					{
-						"name": ""
-					}
-				],
-				"map_locations": [
-					{
-						"map": "Kalidus Channel",
-						"x": 852,
-						"y": 392
-					}
-				]
-			},
-			{
-				"name": "Depths First Room Chest",
-				"chest_unopened_img": "images/chests/red.png",
-				"chest_opened_img": "images/chests/red_o.png",
-				"access_rules": [
-					"@Kalidus Channel Regions/Depths Right"
-				],
-				"sections": [
-					{
-						"name": ""
-					}
-				],
-				"map_locations": [
-					{
-						"map": "Kalidus Channel",
-						"x": 752,
-						"y": 552
-					}
-				]
-			},
-			{
-				"name": "Depths Right Left Chest",
-				"chest_unopened_img": "images/chests/red.png",
-				"chest_opened_img": "images/chests/red_o.png",
-				"access_rules": [
-					"@Kalidus Channel Regions/Depths Right"
-				],
-				"sections": [
-					{
-						"name": ""
-					}
-				],
-				"map_locations": [
-					{
-						"map": "Kalidus Channel",
-						"x": 732,
-						"y": 512
-					}
-				]
-			},
-			{
-				"name": "Depths Right Center Chest",
-				"visibility_rules": [
-					"brownchests"
-				],
-				"access_rules": [
-					"@Kalidus Channel Regions/Depths Right"
-				],
-				"sections": [
-					{
-						"name": ""
-					}
-				],
-				"map_locations": [
-					{
-						"map": "Kalidus Channel",
-						"x": 752,
-						"y": 512
-					}
-				]
-			},
-			{
-				"name": "Depths Right Right Chest",
-				"chest_unopened_img": "images/chests/red.png",
-				"chest_opened_img": "images/chests/red_o.png",
-				"access_rules": [
-					"@Kalidus Channel Regions/Depths Right"
-				],
-				"sections": [
-					{
-						"name": ""
-					}
-				],
-				"map_locations": [
-					{
-						"map": "Kalidus Channel",
-						"x": 772,
-						"y": 512
-					}
-				]
-			},
-			{
-				"name": "Depths Rightmost Shaft Freestanding",
-				"chest_unopened_img": "images/chests/ap.png",
-				"chest_opened_img": "images/chests/ap_bw.png",
-				"access_rules": [
-					"@Kalidus Channel Regions/Depths Right"
-				],
-				"sections": [
-					{
-						"name": ""
-					}
-				],
-				"map_locations": [
-					{
-						"map": "Kalidus Channel",
-						"x": 792,
-						"y": 492
-					}
-				]
-			},
-			{
-				"name": "Right Depths Dead End Chest",
-				"chest_unopened_img": "images/chests/red.png",
-				"chest_opened_img": "images/chests/red_o.png",
-				"access_rules": [
-					"@Kalidus Channel Regions/Depths Right"
-				],
-				"sections": [
-					{
-						"name": ""
-					}
-				],
-				"map_locations": [
-					{
-						"map": "Kalidus Channel",
-						"x": 732,
-						"y": 472
-					}
-				]
-			},
-			{
-				"name": "Depths Secret Room",
-				"chest_unopened_img": "images/chests/red.png",
-				"chest_opened_img": "images/chests/red_o.png",
-				"access_rules": [
-					"@Kalidus Channel Regions/Depths Right"
-				],
-				"sections": [
-					{
-						"name": "Left Chest"
-					},
-					{
-						"name": "Center Chest"
-					},
-					{
-						"name": "Right Chest"
-					}
-				],
-				"map_locations": [
-					{
-						"map": "Kalidus Channel",
-						"x": 792,
-						"y": 432
-					}
-				]
-			},
-			{
-				"name": "Depths Right Shaft Chest",
-				"visibility_rules": [
-					"brownchests"
-				],
-				"access_rules": [
-					"@Kalidus Channel Regions/Depths Right"
-				],
-				"sections": [
-					{
-						"name": ""
-					}
-				],
-				"map_locations": [
-					{
-						"map": "Kalidus Channel",
-						"x": 712,
-						"y": 472
-					}
-				]
-			},
-			{
-				"name": "Depths Central",
-				"visibility_rules": [
-					"brownchests"
-				],
-				"access_rules": [
-					"@Kalidus Channel Regions/Depths Right"
-				],
-				"sections": [
-					{
-						"name": ""
-					}
-				],
-				"map_locations": [
-					{
-						"map": "Kalidus Channel",
-						"x": 662,
-						"y": 472
-					}
-				]
-			},
-			{
-				"name": "Depths Left Tall Room Chest",
-				"visibility_rules": [
-					"brownchests"
-				],
-				"access_rules": [
-					"@Kalidus Channel Regions/Depths Left"
-				],
-				"sections": [
-					{
-						"name": ""
-					}
-				],
-				"map_locations": [
-					{
-						"map": "Kalidus Channel",
-						"x": 552,
-						"y": 432
-					}
-				]
-			},
-			{
-				"name": "Depths Left Tall Room Freestanding",
-				"access_rules": [
-					"@Kalidus Channel Regions/Depths Left"
-				],
-				"sections": [
-					{
-						"name": ""
-					}
-				],
-				"map_locations": [
-					{
-						"map": "Kalidus Channel",
-						"x": 572,
-						"y": 472
-					}
-				]
-			},
-			{
-				"name": "Depths Left Small Vertical Freestanding",
-				"access_rules": [
-					"@Kalidus Channel Regions/Depths Left"
-				],
-				"sections": [
-					{
-						"name": ""
-					}
-				],
-				"map_locations": [
-					{
-						"map": "Kalidus Channel",
-						"x": 592,
-						"y": 512
-					}
-				]
-			},
-			{
-				"name": "Depths Left Chest",
-				"visibility_rules": [
-					"brownchests"
-				],
-				"access_rules": [
-					"@Kalidus Channel Regions/Depths Left"
-				],
-				"sections": [
-					{
-						"name": ""
-					}
-				],
-				"map_locations": [
-					{
-						"map": "Kalidus Channel",
-						"x": 552,
-						"y": 512
-					}
-				]
-			},
-			{
-				"name": "Ship Room",
-				"access_rules": [
-					"@Kalidus Channel Regions/Depths Left"
-				],
-				"sections": [
-					{
-						"name": "Mouse Pickup",
-						"chest_unopened_img": "images/chests/ap.png",
-						"chest_opened_img": "images/chests/ap_bw.png"
-					},
-					{
-						"name": "Upper Right",
-						"chest_unopened_img": "images/chests/ap.png",
-						"chest_opened_img": "images/chests/ap_bw.png"
-					},
-					{
-						"name": "Upper Left",
-						"chest_unopened_img": "images/chests/ap.png",
-						"chest_opened_img": "images/chests/ap_bw.png"
-					},
-					{
-						"name": "Center Left Chest",
-						"chest_unopened_img": "images/chests/red.png",
-						"chest_opened_img": "images/chests/red_o.png"
-					},
-					{
-						"name": "Center Freestanding",
-						"chest_unopened_img": "images/chests/ap.png",
-						"chest_opened_img": "images/chests/ap_bw.png"
-					},
-					{
-						"name": "Center Right Chest",
-						"chest_unopened_img": "images/chests/red.png",
-						"chest_opened_img": "images/chests/red_o.png"
-					},
-					{
-						"name": "Lower Center Chest",
-						"visibility_rules": [
-							"brownchests"
-						]
-					},
-					{
-						"name": "Lower Left Chest",
-						"visibility_rules": [
-							"brownchests"
-						]
-					},
-					{
-						"name": "Lower Right Chest",
-						"visibility_rules": [
-							"brownchests"
-						]
-					}
-				],
-				"map_locations": [
-					{
-						"map": "Kalidus Channel",
-						"x": 602,
-						"y": 562,
-						"size": 24
-					}
-				]
-			},
-			{
-				"name": "Ship Room Hidden Chest",
-				"chest_unopened_img": "images/chests/blue.png",
-				"chest_opened_img": "images/chests/blue_o.png",
-				"access_rules": [
-					"@Kalidus Channel Regions/Depths Left"
-				],
-				"sections": [
-					{
-						"name": ""
-					}
-				],
-				"map_locations": [
-					{
-						"map": "Kalidus Channel",
-						"x": 552,
-						"y": 572
-					}
-				]
-			},
-			{
-				"name": "Deepest Room",
-				"access_rules": [
-					"@Kalidus Channel Regions/Depths Left"
-				],
-				"sections": [
-					{
-						"name": ""
-					}
-				],
-				"map_locations": [
-					{
-						"map": "Kalidus Channel",
-						"x": 632,
-						"y": 572
-					}
-				]
-			},
-			{
-				"name": "Depths Lower Left",
-				"chest_unopened_img": "images/chests/red.png",
-				"chest_opened_img": "images/chests/red_o.png",
-				"access_rules": [
-					"@Kalidus Channel Regions/Depths Left"
-				],
-				"sections": [
-					{
-						"name": ""
-					}
-				],
-				"map_locations": [
-					{
-						"map": "Kalidus Channel",
-						"x": 452,
-						"y": 512
-					}
-				]
-			},
-			{
-				"name": "Lower Exit",
-				"chest_unopened_img": "images/chests/arrow_left.png",
-				"chest_opened_img": "images/chests/arrow_left_bw.png",
-				"access_rules": [
-					"@Kalidus Channel Regions/Depths Left"
-				],
-				"sections": [
-					{
-						"name": ""
-					}
-				],
-				"map_locations": [
-					{
-						"map": "Kalidus Channel",
-						"x": 432,
-						"y": 532
-					}
-				]
-			}
-		]
-	}
+  {
+    "name": "Kalidus Channel Locations",
+    "chest_unopened_img": "images/chests/brown.png",
+    "chest_opened_img": "images/chests/brown_o.png",
+    "children": [
+      {
+        "name": "First Room Underwater",
+        "chest_unopened_img": "images/chests/red.png",
+        "chest_opened_img": "images/chests/red_o.png",
+        "access_rules": ["@Kalidus Channel Regions/Entrance, dive"],
+        "sections": [
+          {
+            "name": ""
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Kalidus Channel",
+            "x": 472,
+            "y": 412
+          }
+        ]
+      },
+      {
+        "name": "Second Room Underwater",
+        "chest_unopened_img": "images/chests/red.png",
+        "chest_opened_img": "images/chests/red_o.png",
+        "access_rules": ["@Kalidus Channel Regions/Entrance, dive"],
+        "sections": [
+          {
+            "name": ""
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Kalidus Channel",
+            "x": 512,
+            "y": 412
+          }
+        ]
+      },
+      {
+        "name": "Third Room Underwater",
+        "visibility_rules": ["brownchests"],
+        "access_rules": ["@Kalidus Channel Regions/Entrance, dive"],
+        "sections": [
+          {
+            "name": ""
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Kalidus Channel",
+            "x": 592,
+            "y": 412
+          }
+        ]
+      },
+      {
+        "name": "Hallway",
+        "access_rules": ["@Kalidus Channel Regions/Entrance"],
+        "sections": [
+          {
+            "name": "Item 1"
+          },
+          {
+            "name": "Item 2",
+            "chest_unopened_img": "images/chests/ap.png",
+            "chest_opened_img": "images/chests/ap_bw.png"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Kalidus Channel",
+            "x": 632,
+            "y": 392
+          }
+        ]
+      },
+      {
+        "name": "Right Side Hidden Item",
+        "chest_unopened_img": "images/chests/ap.png",
+        "chest_opened_img": "images/chests/ap_bw.png",
+        "access_rules": ["@Kalidus Channel Regions/Entrance"],
+        "sections": [
+          {
+            "name": ""
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Kalidus Channel",
+            "x": 692,
+            "y": 392
+          }
+        ]
+      },
+      {
+        "name": "Right Side Underwater Chest",
+        "chest_unopened_img": "images/chests/red.png",
+        "chest_opened_img": "images/chests/red_o.png",
+        "access_rules": ["@Kalidus Channel Regions/Entrance, dive"],
+        "sections": [
+          {
+            "name": ""
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Kalidus Channel",
+            "x": 712,
+            "y": 412
+          }
+        ]
+      },
+      {
+        "name": "Right Exit Underwater Chest",
+        "chest_unopened_img": "images/chests/red.png",
+        "chest_opened_img": "images/chests/red_o.png",
+        "access_rules": ["@Kalidus Channel Regions/Entrance, dive"],
+        "sections": [
+          {
+            "name": ""
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Kalidus Channel",
+            "x": 832,
+            "y": 412
+          }
+        ]
+      },
+      {
+        "name": "Upper Exit",
+        "chest_unopened_img": "images/chests/arrow_right.png",
+        "chest_opened_img": "images/chests/arrow_right_bw.png",
+        "access_rules": ["@Kalidus Channel Regions/Entrance"],
+        "sections": [
+          {
+            "name": ""
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Kalidus Channel",
+            "x": 852,
+            "y": 392
+          }
+        ]
+      },
+      {
+        "name": "Depths First Room Chest",
+        "chest_unopened_img": "images/chests/red.png",
+        "chest_opened_img": "images/chests/red_o.png",
+        "access_rules": ["@Kalidus Channel Regions/Depths Right"],
+        "sections": [
+          {
+            "name": ""
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Kalidus Channel",
+            "x": 752,
+            "y": 552
+          }
+        ]
+      },
+      {
+        "name": "Depths Right Left Chest",
+        "chest_unopened_img": "images/chests/red.png",
+        "chest_opened_img": "images/chests/red_o.png",
+        "access_rules": ["@Kalidus Channel Regions/Depths Right"],
+        "sections": [
+          {
+            "name": ""
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Kalidus Channel",
+            "x": 732,
+            "y": 512
+          }
+        ]
+      },
+      {
+        "name": "Depths Right Center Chest",
+        "visibility_rules": ["brownchests"],
+        "access_rules": ["@Kalidus Channel Regions/Depths Right"],
+        "sections": [
+          {
+            "name": ""
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Kalidus Channel",
+            "x": 752,
+            "y": 512
+          }
+        ]
+      },
+      {
+        "name": "Depths Right Right Chest",
+        "chest_unopened_img": "images/chests/red.png",
+        "chest_opened_img": "images/chests/red_o.png",
+        "access_rules": ["@Kalidus Channel Regions/Depths Right"],
+        "sections": [
+          {
+            "name": ""
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Kalidus Channel",
+            "x": 772,
+            "y": 512
+          }
+        ]
+      },
+      {
+        "name": "Depths Rightmost Shaft Freestanding",
+        "chest_unopened_img": "images/chests/ap.png",
+        "chest_opened_img": "images/chests/ap_bw.png",
+        "access_rules": ["@Kalidus Channel Regions/Depths Right"],
+        "sections": [
+          {
+            "name": ""
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Kalidus Channel",
+            "x": 792,
+            "y": 492
+          }
+        ]
+      },
+      {
+        "name": "Right Depths Dead End Chest",
+        "chest_unopened_img": "images/chests/red.png",
+        "chest_opened_img": "images/chests/red_o.png",
+        "access_rules": ["@Kalidus Channel Regions/Depths Right"],
+        "sections": [
+          {
+            "name": ""
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Kalidus Channel",
+            "x": 732,
+            "y": 472
+          }
+        ]
+      },
+      {
+        "name": "Depths Secret Room",
+        "chest_unopened_img": "images/chests/red.png",
+        "chest_opened_img": "images/chests/red_o.png",
+        "access_rules": ["@Kalidus Channel Regions/Depths Right"],
+        "sections": [
+          {
+            "name": "Left Chest"
+          },
+          {
+            "name": "Center Chest"
+          },
+          {
+            "name": "Right Chest"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Kalidus Channel",
+            "x": 792,
+            "y": 432
+          }
+        ]
+      },
+      {
+        "name": "Depths Right Shaft Chest",
+        "visibility_rules": ["brownchests"],
+        "access_rules": ["@Kalidus Channel Regions/Depths Right"],
+        "sections": [
+          {
+            "name": ""
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Kalidus Channel",
+            "x": 712,
+            "y": 472
+          }
+        ]
+      },
+      {
+        "name": "Depths Central",
+        "visibility_rules": ["brownchests"],
+        "access_rules": ["@Kalidus Channel Regions/Depths Right"],
+        "sections": [
+          {
+            "name": ""
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Kalidus Channel",
+            "x": 662,
+            "y": 472
+          }
+        ]
+      },
+      {
+        "name": "Depths Left Tall Room Chest",
+        "visibility_rules": ["brownchests"],
+        "access_rules": ["@Kalidus Channel Regions/Depths Left"],
+        "sections": [
+          {
+            "name": ""
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Kalidus Channel",
+            "x": 552,
+            "y": 432
+          }
+        ]
+      },
+      {
+        "name": "Depths Left Tall Room Freestanding",
+        "access_rules": ["@Kalidus Channel Regions/Depths Left"],
+        "sections": [
+          {
+            "name": ""
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Kalidus Channel",
+            "x": 572,
+            "y": 472
+          }
+        ]
+      },
+      {
+        "name": "Depths Left Small Vertical Freestanding",
+        "access_rules": ["@Kalidus Channel Regions/Depths Left"],
+        "sections": [
+          {
+            "name": ""
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Kalidus Channel",
+            "x": 592,
+            "y": 512
+          }
+        ]
+      },
+      {
+        "name": "Depths Left Chest",
+        "visibility_rules": ["brownchests"],
+        "access_rules": ["@Kalidus Channel Regions/Depths Left"],
+        "sections": [
+          {
+            "name": ""
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Kalidus Channel",
+            "x": 552,
+            "y": 512
+          }
+        ]
+      },
+      {
+        "name": "Ship Room",
+        "access_rules": ["@Kalidus Channel Regions/Depths Left"],
+        "sections": [
+          {
+            "name": "Mouse Pickup",
+            "chest_unopened_img": "images/chests/ap.png",
+            "chest_opened_img": "images/chests/ap_bw.png",
+            "visibility_rules": ["randomizequestkeyitems"]
+          },
+          {
+            "name": "Upper Right",
+            "chest_unopened_img": "images/chests/ap.png",
+            "chest_opened_img": "images/chests/ap_bw.png"
+          },
+          {
+            "name": "Upper Left",
+            "chest_unopened_img": "images/chests/ap.png",
+            "chest_opened_img": "images/chests/ap_bw.png"
+          },
+          {
+            "name": "Center Left Chest",
+            "chest_unopened_img": "images/chests/red.png",
+            "chest_opened_img": "images/chests/red_o.png"
+          },
+          {
+            "name": "Center Freestanding",
+            "chest_unopened_img": "images/chests/ap.png",
+            "chest_opened_img": "images/chests/ap_bw.png"
+          },
+          {
+            "name": "Center Right Chest",
+            "chest_unopened_img": "images/chests/red.png",
+            "chest_opened_img": "images/chests/red_o.png"
+          },
+          {
+            "name": "Lower Center Chest",
+            "visibility_rules": ["brownchests"]
+          },
+          {
+            "name": "Lower Left Chest",
+            "visibility_rules": ["brownchests"]
+          },
+          {
+            "name": "Lower Right Chest",
+            "visibility_rules": ["brownchests"]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Kalidus Channel",
+            "x": 602,
+            "y": 562,
+            "size": 24
+          }
+        ]
+      },
+      {
+        "name": "Ship Room Hidden Chest",
+        "chest_unopened_img": "images/chests/blue.png",
+        "chest_opened_img": "images/chests/blue_o.png",
+        "access_rules": ["@Kalidus Channel Regions/Depths Left"],
+        "sections": [
+          {
+            "name": ""
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Kalidus Channel",
+            "x": 552,
+            "y": 572
+          }
+        ]
+      },
+      {
+        "name": "Deepest Room",
+        "access_rules": ["@Kalidus Channel Regions/Depths Left"],
+        "sections": [
+          {
+            "name": ""
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Kalidus Channel",
+            "x": 632,
+            "y": 572
+          }
+        ]
+      },
+      {
+        "name": "Depths Lower Left",
+        "chest_unopened_img": "images/chests/red.png",
+        "chest_opened_img": "images/chests/red_o.png",
+        "access_rules": ["@Kalidus Channel Regions/Depths Left"],
+        "sections": [
+          {
+            "name": ""
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Kalidus Channel",
+            "x": 452,
+            "y": 512
+          }
+        ]
+      },
+      {
+        "name": "Lower Exit",
+        "chest_unopened_img": "images/chests/arrow_left.png",
+        "chest_opened_img": "images/chests/arrow_left_bw.png",
+        "access_rules": ["@Kalidus Channel Regions/Depths Left"],
+        "sections": [
+          {
+            "name": ""
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Kalidus Channel",
+            "x": 432,
+            "y": 532
+          }
+        ]
+      }
+    ]
+  }
 ]

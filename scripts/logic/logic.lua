@@ -83,6 +83,10 @@ function generator()
     end
 end
 
+function VanillaQuestKeyItems()
+    return Tracker:ProviderCountForCode("randomizequestkeyitems") == 0
+end
+
 function BarloweNotRequired()
     return Tracker:ProviderCountForCode("reqbarlowe") == 0
 end
