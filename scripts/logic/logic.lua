@@ -43,7 +43,7 @@ function funslide()
 end
 
 function biguppies()
-    return funfly() or has("wings")
+    return has("wings") or funfly()
 end
 function mediumuppies()
     return biguppies() or has("djump")
@@ -52,7 +52,7 @@ function widies()
     return mediumuppies() or has("fast")
 end
 function bigslidies()
-    return funslide() or has("slide")
+    return has("slide") or funslide()
 end
 function mediumslidies()
     return bigslidies() or has("cat")
