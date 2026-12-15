@@ -1,13 +1,14 @@
 {
   "versions": [
     {
-      "package_version": "1.1",
-      "download_url": "https://github.com/Disquietude/CVOoEPT/releases/download/1.1/CVOoEPT.zip",
-      "sha256": "b447f60df8190c80e4626a6e7d55cd97933205d0b68f35cfb2893b96db1075d2",
+      "package_version": "1.2",
+      "download_url": "https://github.com/Disquietude/CVOoEPT/releases/download/1.2/CVOoEPT.zip",
+      "sha256": "dccfd382dca1f049e70d6933a15981fbd96c5616ff14c155e536be8386c1625e",
       "changelog": [
-        "Tracker now properly reads settings from slot data",
-        "Added support for new settings added in version 2.1 of the OoE apworld",
-        "Updated some of the logic for Dracula's Castle"
+        "Glyphsanity locations now only show on the Overview if they're enabled in settings",
+        "Fixed Redire logic marking some locations yellow incorrectly",
+        "Added toggle for Randomize Quest Key Items setting",
+        "Adjusted logic for when Quest Key Items are vanilla"
       ]
     }
   ]
