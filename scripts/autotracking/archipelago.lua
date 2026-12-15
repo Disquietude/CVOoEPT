@@ -184,6 +184,11 @@ function apply_slot_data(slot_data)
 		Tracker:FindObjectForCode("droppedglyphs").Active = true
 	end
 
+	local randomize_quest_key_items = slot_data["include_quest_keys"] > 0
+	if randomize_quest_key_items then
+		Tracker:FindObjectForCode("randomizequestkeyitems").Active = true
+	end
+
 	local family_quests_without_everyone = slot_data["family_quests"] > 0
 	if family_quests_without_everyone then
 		Tracker:FindObjectForCode("familyquestswithouteveryone").Active = true

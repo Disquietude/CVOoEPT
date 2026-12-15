@@ -31,46 +31,18 @@
     "img": "images/settings/stolenglyphs.png",
     "codes": "stolenglyphs, stolensanity"
   },
-  // {
-  //     "name": "Randomize Stolen Glyphs",
-  //     "type": "progressive",
-  //     "allow_disabled": true,
-  //     "stages": [
-  //         {
-  //             "img": "images/chests/ap.png",
-  //             "codes": "stolenglyphs, stolenshuffled",
-  //             "inherit_codes": false
-  //         },
-  //         {
-  //             "img": "images/settings/stolenglyphs.png",
-  //             "codes": "stolenglyphs, stolensanity",
-  //             "inherit_codes": false
-  //         }
-  //     ]
-  // },
   {
     "name": "Randomize Dropped Glyphs",
     "type": "toggle",
     "img": "images/settings/droppedglyphs.png",
     "codes": "droppedglyphs, droppedsanity"
   },
-  // {
-  //     "name": "Randomize Dropped Glyphs",
-  //     "type": "progressive",
-  //     "allow_disabled": true,
-  //     "stages": [
-  //         {
-  //             "img": "images/chests/ap.png",
-  //             "codes": "droppedglyphs, droppedshuffled",
-  //             "inherit_codes": false
-  //         },
-  //         {
-  //             "img": "images/settings/droppedglyphs.png",
-  //             "codes": "droppedglyphs, droppedsanity",
-  //             "inherit_codes": false
-  //         }
-  //     ]
-  // },
+  {
+    "name": "Randomize Quest Key Items",
+    "type": "toggle",
+    "img": "images/settings/randomize_quest_key_items.png",
+    "codes": "randomizequestkeyitems"
+  },
   {
     "name": "Family Quests without Everyone",
     "type": "toggle",
